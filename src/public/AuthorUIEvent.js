@@ -1,0 +1,1 @@
+export default class AuthorUIEvent extends CustomEvent {}

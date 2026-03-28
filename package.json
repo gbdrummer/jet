@@ -1,0 +1,32 @@
+{
+  "name": "jet",
+  "version": "0.0.1",
+  "description": "A web-native, build-free reactive UI library.",
+  "browser": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "setup": "npm i -g rimraf && rimraf package-lock.json && rimraf ./node_modules && npm i && cd ./src && npm run setup && cd ../test && npm run setup",
+    "test": "cd ./test && npm start",
+    "test:array-mapping": "cd ./test && npm run test:array-mapping"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gbdrummer/jet.git"
+  },
+  "keywords": [
+    "UI",
+    "User",
+    "Interface",
+    "JavaScript",
+    "JS",
+    "reactive"
+  ],
+  "author": "Graham Butler",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/gbdrummer/jet/issues"
+  },
+  "homepage": "https://github.com/gbdrummer/jet#readme"
+}

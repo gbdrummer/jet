@@ -1,0 +1,26 @@
+{
+  "name": "authorui-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "setup": "rimraf package-lock.json && rimraf ./node_modules && npm i && npx playwright install",
+    "start": "npx playwright test",
+    "test:array-mapping": "playwright test tests/array-mapping.spec.js -c playwright.config.js --project=chromium --reporter=line --retries=0 --workers=4"
+  },
+  "config": {
+    "aui": {
+      "name": "AuthorUI Tests",
+      "port": 4432,
+      "spa": true
+    }
+  },
+  "keywords": [],
+  "author": "Graham Butler",
+  "license": "UNLICENSED",
+  "description": "Test Suite for AuthorUI JavaScript UI Library",
+  "devDependencies": {
+    "authorui": "file:../src",
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.5"
+  }
+}

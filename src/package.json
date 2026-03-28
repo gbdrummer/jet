@@ -1,0 +1,16 @@
+{
+  "name": "authorui-src",
+  "type": "module",
+  "version": "0.0.1-alpha.1",
+  "description": "AuthorUI JavaScript UI Library Source Code",
+  "main": "index.js",
+  "scripts": {
+    "setup": "rimraf package-lock.json && rimraf ./node_modules && npm i"
+  },
+  "author": "Graham Butler",
+  "license": "MIT",
+  "dependencies": {
+    "scheduler-polyfill": "^1.2.1",
+    "urlpattern-polyfill": "^10.0.0"
+  }
+}
